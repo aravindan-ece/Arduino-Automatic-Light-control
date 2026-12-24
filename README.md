@@ -48,3 +48,5 @@ See "automatic-light.ino" (automatic-light.ino).
 Conclusion
 
 The system automatically controls the LED based on ambient light intensity.
+## wiring Diagram
+![Wiring Diagram](wiring-digram.png)
